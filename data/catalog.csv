@@ -1,0 +1,9 @@
+code,name,unit,keywords
+MAD-CLT-100,Panel CLT 100 mm (C24),m2,clt contralaminada panel 100
+MAD-CLT-140,Panel CLT 140 mm (C24),m2,clt contralaminada panel 140
+MAD-GLT-200,Viga madera laminada GL24h 200x400,m,viga laminada gl24h glulam 200x400
+MAD-GLT-160,Pilar madera laminada GL24h 160x160,m,pilar laminada gl24h 160x160
+FIJ-TOR-8,Tornillo estructural 8x200 mm,ud,tornillo estructural 8x200 autotaladrante
+FIJ-ESC-90,Escuadra de anclaje 90 mm,ud,escuadra angular anclaje 90
+IMP-MEM-01,Membrana impermeable transpirable,m2,membrana impermeable transpirable lamina
+AIS-FIB-60,Aislante fibra de madera 60 mm,m2,aislante fibra madera 60 panel aislamiento

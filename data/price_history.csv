@@ -1,0 +1,14 @@
+code,site,supplier,unit_price,date
+MAD-CLT-100,Obra Sant Andreu,Maderas Norte,92.00,2026-09-12
+MAD-CLT-100,Obra Sabadell,Maderas Norte,95.50,2026-10-03
+MAD-CLT-100,Obra Girona,Timber Iberia,90.00,2026-11-20
+MAD-CLT-140,Obra Sant Andreu,Maderas Norte,121.00,2026-09-12
+MAD-CLT-140,Obra Girona,Timber Iberia,118.50,2026-11-20
+MAD-GLT-200,Obra Sant Andreu,Maderas Norte,64.00,2026-09-12
+MAD-GLT-200,Obra Sabadell,Laminados del Ebro,61.00,2026-10-15
+MAD-GLT-160,Obra Sabadell,Laminados del Ebro,38.00,2026-10-15
+FIJ-TOR-8,Obra Sant Andreu,Fijaciones BCN,1.10,2026-09-20
+FIJ-TOR-8,Obra Girona,Fijaciones BCN,1.15,2026-11-22
+FIJ-ESC-90,Obra Girona,Fijaciones BCN,3.40,2026-11-22
+IMP-MEM-01,Obra Sabadell,Envolventes SL,4.20,2026-10-20
+AIS-FIB-60,Obra Sabadell,Envolventes SL,11.80,2026-10-20
